@@ -13,11 +13,11 @@ gurzolajos27@gmail.com | Eindhoven, Netherlands | github.com/gl0527
 
 ## Experience
 
-Oct 2022 -
-:   Software engineer - **ASML** - *Eindhoven, Netherlands*
+**Oct 2022 - Present**
+Software engineer - ASML - *Eindhoven, Netherlands*
 
-Sept 2021 - Sept 2022
-:   Software engineer - **Ibeo Automotive Eindhoven** - *Eindhoven, Netherlands*
+**Sept 2021 - Sept 2022**
+Software engineer - Ibeo Automotive Eindhoven - *Eindhoven, Netherlands*
 
 * Product: virtual environment for sensor simulation
 * Technologies: Linux Mint 19.3, Windows 10, C++17, GoogleTest, Eigen, CMake, git
@@ -28,8 +28,8 @@ Sept 2021 - Sept 2022
       and integrate them into the simulation
     * Licensing: Encrypt and license binaries using the Wibu toolchain
 
-Jan 2020 - Aug 2021
-:   Software engineer - **Cargometer GmbH** - *Vienna, Austria*
+**Jan 2020 - Aug 2021**
+Software engineer - Cargometer GmbH - *Vienna, Austria*
 
 * Product: cargo measuring system used in logistics
 * Technologies: Debian 10, C++17, Boost, Eigen, OpenCV, PCL, Matrox, Azure Kinect, GoogleTest, CMake, git,
@@ -41,8 +41,8 @@ Jan 2020 - Aug 2021
     * Build 3D trajectories from 2D ArUco marker detections
     * Real-time datamatrix detection for cargo identification
 
-Jun 2019 - Sept 2019
-:   Software engineer - **Shapr3D** - *Budapest, Hungary*
+**Jun 2019 - Sept 2019**
+Software engineer - Shapr3D - *Budapest, Hungary*
 
 * Working on a 3D CAD software aimed for mobile devices in Swift and C++17
 * Methodology: agile
@@ -51,8 +51,8 @@ Jun 2019 - Sept 2019
 * Version control system: git
 * Other tools: Bitrise, Confluence, Figma, FireBase, Jira, Slack
 
-Jun 2017 - Jun 2019
-:   Software engineer - **Graphisoft SE** - *Budapest, Hungary*
+**Jun 2017 - Jun 2019**
+Software engineer - Graphisoft SE - *Budapest, Hungary*
 
 * Working on a 3D CAD software called ArchiCAD
 * 14+M LOC (partly legacy) C/C++ codebase
@@ -75,8 +75,8 @@ Jun 2017 - Jun 2019
       of another process. I collected the module list information of the managed process,
       and built up a call stack from that.
 
-Feb 2016 - Sept 2016
-:   Software engineering intern - **Ericsson** - *Budapest, Hungary*
+**Feb 2016 - Sept 2016**
+Software engineering intern - Ericsson - *Budapest, Hungary*
 
 * Performance profiling and code coverage measurement of cloud-based applications
 * Python and bash scripting
