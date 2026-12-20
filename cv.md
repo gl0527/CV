@@ -109,8 +109,8 @@ Software engineering intern - Ericsson - *Budapest, Hungary*
 
 ## Education
 
-2016-2018
-:   **MSc, Computer Engineering**; Budapest University of Technology and Economics (Budapest)
+**2016-2018**
+**MSc, Computer Engineering**; Budapest University of Technology and Economics (Budapest)
 
 *Thesis title: Developing a general purpose, component-based game engine*
 
@@ -124,7 +124,7 @@ Specialization: visual informatics; main subjects:
 * GPGPU: OpenCL
 * rendering: WebGL, Javascript
 
-2012-2016
-:   **BSc, Computer Engineering**; Budapest University of Technology and Economics (Budapest)
+**2012-2016**
+**BSc, Computer Engineering**; Budapest University of Technology and Economics (Budapest)
 
 *Thesis title: Designing and implementing a component based game engine using Ogre3D and Bullet*
