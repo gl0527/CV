@@ -24,14 +24,16 @@ Sept 2021 - Sept 2022
     * IDEs: Visual Studio, Vim
     * Tools: Bitbucket, Jira, Jenkins, Confluence
     * Notable projects:
-        * Test-drive re-simulation: Create 3D trajectories for vehicles from GPS measurement points, and integrate them into the simulation
+        * Test-drive re-simulation: Create 3D trajectories for vehicles from GPS measurement points,
+          and integrate them into the simulation
         * Licensing: Encrypt and license binaries using the Wibu toolchain
 
 Jan 2020 - Aug 2021
 :   Software engineer - **Cargometer GmbH** - *Vienna, Austria*
 
     * Product: cargo measuring system used in logistics
-    * Technologies: Debian 10, C++17, Boost, Eigen, OpenCV, PCL, Matrox, Azure Kinect, GoogleTest, CMake, git, point clouds, ToF sensors
+    * Technologies: Debian 10, C++17, Boost, Eigen, OpenCV, PCL, Matrox, Azure Kinect, GoogleTest, CMake, git,
+      point clouds, ToF sensors
     * IDEs: Visual Studio Code, QtCreator, Vim
     * Tools: Bitbucket, Jira, Confluence, TeamCity, NextCloud
     * Notable projects:
@@ -62,12 +64,16 @@ Jun 2017 - Jun 2019
     * Debugging tools: Process Monitor, Process Explorer, DebugView, Telerik Fiddler
     * Other tools: Crucible, Jenkins, Microsoft Teams, TestTrack, Visual Assist
     * Notable projects:
-        * Code coverage: I integrated a tool called CTC into our build system. Meanwhile I found some bugs in this tool and even in the MSVC compiler also.
-        * Distributed build: I integrated IncrediBuild into our build system. I achieved a 66% performance boost in the build process utilizing 44 cores from our local network.
-        * Telemetry: An internal tool was slow, had to figure out why. I used a thread to collect data from the tool, and another thread to periodically send the data to an internal
-        server in JSON format.
-        * Out-of-process crash reporting on Mac: I created a class for reading from and writing into the memory space of another process. I collected the module list
-    information of the managed process, and built up a call stack from that.
+        * Code coverage: I integrated a tool called CTC into our build system.
+          Meanwhile I found some bugs in this tool and even in the MSVC compiler also.
+        * Distributed build: I integrated IncrediBuild into our build system.
+          I achieved a 66% performance boost in the build process utilizing 44 cores from our local network.
+        * Telemetry: An internal tool was slow, had to figure out why.
+          I used a thread to collect data from the tool, and another thread to periodically send the data to an internal
+          server in JSON format.
+        * Out-of-process crash reporting on Mac: I created a class for reading from and writing into the memory space
+          of another process. I collected the module list information of the managed process,
+          and built up a call stack from that.
 
 Feb 2016 - Sept 2016
 :   Software engineering intern - **Ericsson** - *Budapest, Hungary*
@@ -87,8 +93,8 @@ Feb 2016 - Sept 2016
 
 * Language skills:
 
-    * Hungarian (native speaker)
-    * English (good, B2)
+    * Hungarian (native)
+    * English (B2)
     * Italian (beginner)
 
 * Job-related skills:
