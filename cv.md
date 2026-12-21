@@ -2,7 +2,10 @@
 
 **Software Engineer**
 
-gurzolajos27@gmail.com | Eindhoven, Netherlands | github.com/gl0527
+[mail](mailto:gurzolajos27@gmail.com) |
+[phone](tel:+31644127709) |
+[LinkedIn](www.linkedin.com/in/lajos-gurzo-3436a393) |
+[GitHub](www.github.com/gl0527)
 
 ---
 
