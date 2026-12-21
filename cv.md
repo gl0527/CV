@@ -68,7 +68,7 @@ Software engineer - Graphisoft SE - *Budapest, Hungary*
 
 * Product: 3D CAD software called ArchiCAD
 * Notable projects:
-    * Code coverage tool integration into the build system
+    * Integrated code coverage tool CTC into the build system
     * Integrated distributed build tool IncrediBuild into the build system.
       Result: 66% faster builds using 44 CPU cores from the local network.
     * Created and integrated a telemetry layer into an internal tool for diagnostics purposes
