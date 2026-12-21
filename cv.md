@@ -3,7 +3,7 @@
 **Software Engineer**
 
 [mail](mailto:gurzolajos27@gmail.com) |
-[phone](tel:+31644127709) |
+[+31 6 44127709](tel:+31644127709) |
 [LinkedIn](www.linkedin.com/in/lajos-gurzo-3436a393) |
 [GitHub](www.github.com/gl0527)
 
