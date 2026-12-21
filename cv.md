@@ -9,8 +9,29 @@
 
 ---
 
-> Software engineer with 8+ years of experience, with a solid C++ background
-> and an interest in computer graphics, GPU programming, embedded software, image processing and computer vision.
+Software engineer with 8+ years of experience, with a solid C++ background
+and an interest in computer graphics, GPU programming, embedded software, image processing and computer vision.
+
+---
+
+## Skills
+
+### Professional
+* Languages: C++, C, Python, Bash
+* Libraries: GoogleTest, Boost, Eigen, OpenCV, PCL
+* Hardware: Matrox, Azure Kinect
+* Version control: Git, Perforce
+* Build: CMake, Jam
+* Platforms: Linux, Windows, macOS
+
+### Academic projects
+* Graphics/Computer vision: OpenGL, Direct3D 11, HLSL, CUDA, OpenCL, WebGL
+* Frameworks: Ogre3D, Unity, Bullet, Qt, Blender, ParaView, OpenMesh, MATLAB
+
+### Languages
+* Hungarian: Native
+* English: B2
+* Italian: Beginner
 
 ---
 
@@ -89,24 +110,6 @@ Software engineering intern - Ericsson - *Budapest, Hungary*
 * Build system: CMake
 * Version control system: git
 * Other tools: Jira, Jenkins
-
----
-
-## Other Skills
-
-* Language skills:
-    * Hungarian (native)
-    * English (B2)
-    * Italian (beginner)
-* Job-related skills:
-    * proactive mindset
-    * confident problem solving skills
-    * analytical mindset
-    * fast decision making
-    * working with UML diagrams
-    * working with design patterns
-    * familiarity with the SOLID principles
-    * team player
 
 ---
 
