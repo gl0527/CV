@@ -46,7 +46,7 @@ and an interest in computer graphics, GPU programming, embedded software, image 
 **Software engineer** | ASML | Eindhoven, Netherlands | Oct 2022 - Present
 
 
-**Software engineer** | Ibeo Automotive Eindhoven | Eindhoven, Netherlands | Sept 2021 - Sept 2022
+**Software engineer** | Ibeo Automotive Eindhoven | Eindhoven, Netherlands | Sep 2021 - Sep 2022
 
 - Worked on a virtual environment for automotive sensor simulation.
 - Created 3D trajectories from GPS measurement points for test-drive re-simulation.
@@ -61,7 +61,7 @@ and an interest in computer graphics, GPU programming, embedded software, image 
 - Implemented real-time Data Matrix detection for cargo identification.
 
 
-**Software engineer** | Shapr3D | Budapest, Hungary | Jun 2019 - Sept 2019
+**Software engineer** | Shapr3D | Budapest, Hungary | Jun 2019 - Sep 2019
 
 - Worked on a 3D CAD software for mobile devices.
 
@@ -75,7 +75,7 @@ and an interest in computer graphics, GPU programming, embedded software, image 
 - Implemented out-of-process crash reporting on macOS to capture call stacks.
 
 
-**Software engineering intern** | Ericsson | Budapest, Hungary | Feb 2016 - Sept 2016
+**Software engineering intern** | Ericsson | Budapest, Hungary | Feb 2016 - Sep 2016
 
 - Profiled performance and measured code coverage for cloud-based applications.
 
