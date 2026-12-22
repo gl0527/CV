@@ -17,78 +17,77 @@ and an interest in computer graphics, GPU programming, embedded software, image 
 ## Skills
 
 ### Professional
-* Languages: C++, C, Python, Bash
-* Libraries: GoogleTest, Boost, Eigen, OpenCV, PCL
-* Hardware: Matrox, Azure Kinect
-* Version control: Git, Perforce
-* Build: CMake, Jam
-* Licensing: Wibu CodeMeter
-* Platforms: Linux, Windows, macOS
+
+- Languages: C++, C, Python, Bash
+- Libraries: GoogleTest, Boost, Eigen, OpenCV, PCL
+- Hardware: Matrox, Azure Kinect
+- Version control: Git, Perforce
+- Build: CMake, Jam
+- Licensing: Wibu CodeMeter
+- Platforms: Linux, Windows, macOS
+
 
 ### Academic projects
-* Graphics/Computer vision: OpenGL, Direct3D 11, HLSL, CUDA, OpenCL, WebGL
-* Frameworks: Ogre3D, Unity, Bullet, Qt, Blender, ParaView, OpenMesh, MATLAB
+
+- Graphics/Computer vision: OpenGL, Direct3D 11, HLSL, CUDA, OpenCL, WebGL
+- Frameworks: Ogre3D, Unity, Bullet, Qt, Blender, ParaView, OpenMesh, MATLAB
+
 
 ### Languages
-* Hungarian: Native
-* English: B2
-* Italian: Beginner
+
+- Hungarian: Native
+- English: B2
+- Italian: Beginner
 
 ---
 
 ## Experience
 
-**Oct 2022 - Present**
-Software engineer - ASML - *Eindhoven, Netherlands*
+**Software engineer** | ASML | Eindhoven, Netherlands | Oct 2022 - Present
 
-**Sept 2021 - Sept 2022**
-Software engineer - Ibeo Automotive Eindhoven - *Eindhoven, Netherlands*
 
-* Product: virtual environment for automotive sensor simulation
-* Notable projects:
-    * Test-drive re-simulation: Create 3D trajectories from GPS measurement points
-    * Licensing: Encrypt and license binaries using the Wibu toolchain
+**Software engineer** | Ibeo Automotive Eindhoven | Eindhoven, Netherlands | Sept 2021 - Sept 2022
 
-**Jan 2020 - Aug 2021**
-Software engineer - Cargometer GmbH - *Vienna, Austria*
+- Worked on a virtual environment for automotive sensor simulation.
+- Created 3D trajectories from GPS measurement points for test-drive re-simulation.
+- Implemented binary encryption and licensing with the Wibu toolchain.
 
-* Product: cargo measuring system used in logistics
-* Notable projects:
-    * Azure Kinect integration into an existing internal streaming system
-    * Build 3D trajectories from 2D ArUco marker detections
-    * Real-time datamatrix detection for cargo identification
 
-**Jun 2019 - Sept 2019**
-Software engineer - Shapr3D - *Budapest, Hungary*
+**Software engineer** Software engineer | Cargometer GmbH | Vienna, Austria | Jan 2020 - Aug 2021
 
-* Product: 3D CAD software for mobile devices
+- Worked on a cargo measuring system used in logistics.
+- Integrated Azure Kinect into the existing streaming system.
+- Generated 3D trajectories from 2D ArUco marker detections.
+- Implemented real-time Data Matrix detection for cargo identification.
 
-**Jun 2017 - Jun 2019**
-Software engineer - Graphisoft SE - *Budapest, Hungary*
 
-* Product: 3D CAD software called ArchiCAD
-* Notable projects:
-    * Integrated code coverage tool CTC into the build system
-    * Integrated distributed build tool IncrediBuild into the build system.
-      Result: 66% faster builds using 44 CPU cores from the local network.
-    * Created and integrated a telemetry layer into the License Manager Tool for diagnostics purposes
-    * Created out-of-process crash reporting on macOS to be able to report call stack info from a crashed process
+**Software engineer** | Shapr3D | Budapest, Hungary | Jun 2019 - Sept 2019
 
-**Feb 2016 - Sept 2016**
-Software engineering intern - Ericsson - *Budapest, Hungary*
+- Worked on a 3D CAD software for mobile devices.
 
-* Performance profiling and code coverage measurement of cloud-based applications
+
+**Software engineer** | Graphisoft SE | Budapest, Hungary | Jun 2017 - Jun 2019
+
+- Worked on the 3D CAD software called ArchiCAD.
+- Integrated CTC code coverage and IncrediBuild distributed builds into the build system.
+- Reduced full build times by 66% using 44 CPU cores across the local network.
+- Built a telemetry layer for diagnostics in the License Manager Tool.
+- Implemented out-of-process crash reporting on macOS to capture call stacks.
+
+
+**Software engineering intern** | Ericsson | Budapest, Hungary | Feb 2016 - Sept 2016
+
+- Profiled performance and measured code coverage for cloud-based applications.
 
 ---
 
 ## Education
 
-**2016-2018**
-**MSc, Computer Engineering**; Budapest University of Technology and Economics (Budapest)
+**MSc, Computer Engineering** | Budapest University of Technology and Economics | Budapest | 2016 - 2018
 
-*Thesis title: Developing a general purpose, component-based game engine*
+- Thesis: Developing a general purpose, component-based game engine
 
-**2012-2016**
-**BSc, Computer Engineering**; Budapest University of Technology and Economics (Budapest)
 
-*Thesis title: Designing and implementing a component based game engine using Ogre3D and Bullet*
+**BSc, Computer Engineering** | Budapest University of Technology and Economics | Budapest | 2012 - 2016
+
+- Thesis: Designing and implementing a component based game engine using Ogre3D and Bullet
