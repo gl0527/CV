@@ -71,7 +71,7 @@ Software engineer - Graphisoft SE - *Budapest, Hungary*
     * Integrated code coverage tool CTC into the build system
     * Integrated distributed build tool IncrediBuild into the build system.
       Result: 66% faster builds using 44 CPU cores from the local network.
-    * Created and integrated a telemetry layer into an internal tool for diagnostics purposes
+    * Created and integrated a telemetry layer into the License Manager Tool for diagnostics purposes
     * Created out-of-process crash reporting on macOS to be able to report call stack info from a crashed process
 
 **Feb 2016 - Sept 2016**
