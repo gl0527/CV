@@ -53,7 +53,7 @@ and an interest in computer graphics, GPU programming, embedded software, image 
 - Implemented binary encryption and licensing with the Wibu toolchain.
 
 
-**Software engineer** Software engineer | Cargometer GmbH | Vienna, Austria | Jan 2020 - Aug 2021
+**Software engineer** | Cargometer GmbH | Vienna, Austria | Jan 2020 - Aug 2021
 
 - Worked on a cargo measuring system used in logistics.
 - Integrated Azure Kinect into the existing streaming system.
