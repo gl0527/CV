@@ -9,7 +9,7 @@
 
 ---
 
-Software engineer with 8+ years of experience, with a solid C++ background
+Software Engineer with 8+ years of experience, with a solid C++ background
 and an interest in computer graphics, GPU programming, embedded software, image processing and computer vision.
 
 ---
@@ -43,17 +43,17 @@ and an interest in computer graphics, GPU programming, embedded software, image 
 
 ## Experience
 
-**Software engineer** | ASML | Eindhoven, Netherlands | Oct 2022 - Present
+**Software Engineer** | ASML | Eindhoven, Netherlands | Oct 2022 - Present
 
 
-**Software engineer** | Ibeo Automotive Eindhoven | Eindhoven, Netherlands | Sep 2021 - Sep 2022
+**Software Engineer** | Ibeo Automotive Eindhoven | Eindhoven, Netherlands | Sep 2021 - Sep 2022
 
 - Worked on a virtual environment for automotive sensor simulation.
 - Created 3D trajectories from GPS measurement points for test-drive re-simulation.
 - Implemented binary encryption and licensing with the Wibu toolchain.
 
 
-**Software engineer** | Cargometer GmbH | Vienna, Austria | Jan 2020 - Aug 2021
+**Software Engineer** | Cargometer GmbH | Vienna, Austria | Jan 2020 - Aug 2021
 
 - Worked on a cargo measuring system used in logistics.
 - Integrated Azure Kinect into the existing streaming system.
@@ -61,12 +61,12 @@ and an interest in computer graphics, GPU programming, embedded software, image 
 - Implemented real-time Data Matrix detection for cargo identification.
 
 
-**Software engineer** | Shapr3D | Budapest, Hungary | Jun 2019 - Sep 2019
+**Software Engineer** | Shapr3D | Budapest, Hungary | Jun 2019 - Sep 2019
 
 - Worked on a 3D CAD software for mobile devices.
 
 
-**Software engineer** | Graphisoft SE | Budapest, Hungary | Jun 2017 - Jun 2019
+**Software Engineer** | Graphisoft SE | Budapest, Hungary | Jun 2017 - Jun 2019
 
 - Worked on the 3D CAD software called ArchiCAD.
 - Integrated CTC code coverage and IncrediBuild distributed builds into the build system.
@@ -75,7 +75,7 @@ and an interest in computer graphics, GPU programming, embedded software, image 
 - Implemented out-of-process crash reporting on macOS to capture call stacks.
 
 
-**Software engineering intern** | Ericsson | Budapest, Hungary | Feb 2016 - Sep 2016
+**Software Engineering intern** | Ericsson | Budapest, Hungary | Feb 2016 - Sep 2016
 
 - Profiled performance and measured code coverage for cloud-based applications.
 
