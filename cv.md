@@ -45,6 +45,10 @@ and an interest in computer graphics, GPU programming, embedded software, image 
 
 **Software Engineer** | ASML | Eindhoven, Netherlands | Oct 2022 - Present
 
+- Developed measurement and modelling of silicon wafer heightmaps.
+- Designed and prototyped a memory pool solution for matrix-heavy algorithms.
+- Designed the introduction of a diagnostics item on a specific machine type.
+
 
 **Software Engineer** | Ibeo Automotive Eindhoven | Eindhoven, Netherlands | Sep 2021 - Sep 2022
 
